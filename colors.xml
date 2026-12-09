@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_black">#0B0912</color>
+    <color name="accent_purple">#A855F7</color>
+    <color name="accent_blue">#6366F1</color>
+    <color name="surface">#17122A</color>
+    <color name="widget_top">#3B0F7A</color>
+    <color name="widget_bottom">#1E1452</color>
+    <color name="input_bg">#221A3D</color>
+    <color name="button_bg">#7C3AED</color>
+    <color name="text_primary">#F5F3FF</color>
+    <color name="text_muted">#A9A3C4</color>
+</resources>

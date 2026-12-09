@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TranslatePro</string>
+    <string name="main_intro">TranslatePro\n\nTo add the widget, long-press your home screen, open Widgets, and choose TranslatePro.</string>
+    <string name="widget_description">Translate text right from your home screen</string>
+    <string name="widget_input_hint">Tap to type text</string>
+    <string name="widget_result_hint">Translation appears here</string>
+    <string name="widget_empty_text">Type something first</string>
+    <string name="widget_translating">Translating…</string>
+    <string name="input_title">Enter text</string>
+    <string name="input_hint">Type or paste text (max 500 characters)</string>
+    <string name="translate">Translate</string>
+    <string name="copy">Copy</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="copied">Translation copied</string>
+    <string name="nothing_to_copy">Nothing to copy yet</string>
+</resources>
